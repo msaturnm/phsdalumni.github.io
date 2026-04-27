@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PHSD High School Alumni</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PHSD High School Alumni community site" />
+  <style>
+    :root {
+      --primary: #003366;
+      --accent: #ffcc00;
+      --bg: #f5f5f5;
+      --text: #222;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.9rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    nav {
+      background: #02274f;
+      color: white;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 0.5rem 1rem 0.75rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    nav a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem 2rem;
+    }
+    section {
+      background: white;
+      margin-bottom: 1.25rem;
+      border-radius: 0.5rem;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    section h2 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.25rem;
+      border-bottom: 2px solid #e5e5e5;
+      padding-bottom: 0.35rem;
+    }
+    .hero-highlight {
+      background: #fffbe6;
+      border-left: 4px solid var(--accent);
+      padding: 0.75rem 1rem;
+      margin: 0.5rem 0 0;
+      border-radius: 0.35rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem 1.25rem;
+    }
+    .card {
+      border-radius: 0.4rem;
+      border: 1px solid #e5e5e5;
+      padding: 0.75rem 0.9rem;
+      background: #fcfcfc;
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.35rem;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.93rem;
+    }
+    ul {
+      padding-left: 1.1rem;
+      margin: 0.25rem 0 0.5rem;
+    }
+    li {
+      margin-bottom: 0.25rem;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.45rem 0.9rem;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+    .cta.alt {
+      background: white;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .cta:hover {
+      opacity: 0.9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid #e0e0e0;
+      padding: 0.45rem 0.5rem;
+      text-align: left;
+    }
+    th {
+      background: #f0f4f8;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+      padding: 1rem;
+      border-top: 1px solid #e0e0e0;
+      background: #fafafa;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background: #eef3fb;
+      color: var(--primary);
+      margin-left: 0.3rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      section { padding: 1rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PHSD High School Alumni</h1>
+    <p>Connecting graduates, sharing stories, and supporting the next generation.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#news">News &amp; Events</a>
+    <a href="#reunions">Reunions</a>
+    <a href="#alumni">Notable Alumni</a>
+    <a href="#support">Support PHSD</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About the Alumni Association</h2>
+      <p>
+        Welcome to the official PHSD High School Alumni website. This site is a central hub for graduates to stay informed,
+        reconnect with classmates, and learn how to give back to the school community.
+      </p>
+      <div class="hero-highlight">
+        <strong>Stay connected:</strong> Make sure your contact information is up to date so we can invite you to reunions,
+        special events, and share important school news.
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>News &amp; Upcoming Events</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Alumni Newsletter <span class="tag">Quarterly</span></h3>
+          <p>
+            Our digital newsletter features school updates, alumni spotlights, and opportunities to get involved.
+            Add a link to your latest PDF or mailing list here.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Campus Updates</h3>
+          <p>
+            Share brief updates about facilities improvements, academic achievements, or new programs so alumni can
+            see how the school is growing.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Volunteer Opportunities</h3>
+          <p>
+            List mentoring programs, career talks, or panels where alumni can speak with current students.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reunions">
+      <h2>Class Reunions</h2>
+      <p>
+        Use this section to highlight upcoming reunions and provide a summary of recent events for each graduating class.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Class Year</th>
+            <th>Next Reunion</th>
+            <th>Details / Contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Class of 2010</td>
+            <td>Summer 2030 (20‑Year)</td>
+            <td>Email: classof2010@phsdalumni.org</td>
+          </tr>
+          <tr>
+            <td>Class of 2015</td>
+            <td>TBD</td>
+            <td>Check back for updates or join the mailing list.</td>
+          </tr>
+          <tr>
+            <td>Class of 2020</td>
+            <td>TBD</td>
+            <td>Seeking volunteers to help organize the 10‑year reunion.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="alumni">
+      <h2>Alumni Highlights</h2>
+      <p>
+        Spotlight alumni achievements in higher education, careers, community service, arts, athletics, and more.
+        You can rotate stories here a few times per year.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Academic &amp; Professional</h3>
+          <ul>
+            <li>Graduates pursuing advanced degrees.</li>
+            <li>Entrepreneurs and small business owners.</li>
+            <li>Leaders in technology, healthcare, and public service.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Arts &amp; Athletics</h3>
+          <ul>
+            <li>Musicians, writers, and visual artists.</li>
+            <li>College and professional athletes.</li>
+            <li>Coaches and trainers giving back to the community.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Community Impact</h3>
+          <ul>
+            <li>Volunteers and nonprofit founders.</li>
+            <li>Alumni serving in local government.</li>
+            <li>Scholarship and fundraising leaders.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>Support PHSD Students</h2>
+      <p>
+        Alumni support helps fund scholarships, programs, and experiences that current students might not otherwise have.
+        You can direct visitors to official school donation channels here.
+      </p>
+      <p>
+        Examples of ways to help:
+      </p>
+      <ul>
+        <li>Contribute to the alumni scholarship fund.</li>
+        <li>Offer internships or job‑shadowing experiences.</li>
+        <li>Serve as a guest speaker for classes or clubs.</li>
+      </ul>
+      <a class="cta" href="#contact">Contact us about giving</a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Mailing List</h2>
+      <p>
+        Use this area to let alumni update their information and reach the alumni office. If you use an external form
+        (Google Forms, school system, etc.), link it with the button below.
+      </p>
+      <p>
+        Email: <a href="mailto:alumni@phsdalumni.org">alumni@phsdalumni.org</a><br />
+        Office phone: (000) 000‑0000<br />
+        Mailing address: PHSD High School Alumni Office
+      </p>
+      <a class="cta alt" href="#">Join the Alumni Mailing List</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> PHSD High School Alumni Association. All rights reserved.
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
